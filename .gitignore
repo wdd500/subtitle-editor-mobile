@@ -1,0 +1,33 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+**/build/
+# 已移除的语音转文字功能遗留的本地库（55 MB，不参与构建，也不入库）
+/app/libs/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# 本地签名材料：密钥库与口令不进版本库
+/subtitle-release.jks
+/keystore.properties
+*.jks
+*.keystore
+
+# 打包产物（给手机装的 apk）
+/dist
+
+# 本地调试过程产物（截图/日志/临时脚本输出），不入库
+/shots
+/.100x
+/build_log.txt
+/build_out.txt
+/gradle_out.txt
+/test_out.txt
+/used_strings.txt
+/.100x_compile*.txt
+/build_out_shot.png

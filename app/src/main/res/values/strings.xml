@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">字幕编辑器</string>
+
+    <!-- 首页 -->
+    <string name="home_title">字幕编辑器</string>
+    <string name="home_subtitle">浏览 · 查看 · 修改字幕，支持 SRT / ASS / VTT / SubViewer</string>
+    <string name="open_subtitle">打开字幕文件</string>
+    <string name="open_video">打开视频文件（可选）</string>
+    <string name="recent_files">最近打开</string>
+    <string name="no_recent_files">暂无最近打开的文件</string>
+    <string name="clear_recent">清除最近记录</string>
+    <string name="home_resume">继续上次浏览</string>
+    <string name="badge_subtitle">字幕</string>
+    <string name="badge_video">视频</string>
+
+    <!-- 常用文件夹（快速访问） -->
+    <string name="favorites_title">常用文件夹</string>
+    <string name="favorites_add">添加</string>
+    <string name="favorites_remove">移出常用文件夹</string>
+    <string name="favorites_empty">还没有常用文件夹。点「添加」选一个放字幕的目录，之后一点就直达该目录，不经过系统文件选择器。</string>
+    <string name="menu_add_favorite_folder">添加到常用文件夹…</string>
+
+    <!-- 常用文件夹浏览 -->
+    <string name="browse_title">%1$s</string>
+    <string name="browse_up">上一级</string>
+    <string name="browse_folder_count">子目录</string>
+    <string name="browse_empty">这个目录下没有可见的字幕或视频文件</string>
+    <string name="browse_files_hint">共 %1$d 个可打开的文件，点一下就直接打开</string>
+    <string name="browse_remove">移出常用文件夹</string>
+    <string name="browse_close">关闭</string>
+
+    <!-- 编辑器顶部 -->
+    <string name="menu_save">保存</string>
+    <string name="menu_save_as">另存为…</string>
+    <string name="menu_undo">撤销</string>
+    <string name="menu_redo">重做</string>
+    <string name="menu_shift_times">平移时间…</string>
+    <string name="menu_search_replace">查找与替换</string>
+    <string name="menu_settings">设置</string>
+    <string name="menu_close">关闭文件</string>
+    <string name="menu_insert_after">在选中行后插入</string>
+    <string name="menu_append">在末尾追加</string>
+    <string name="menu_casing_upper">全部转为大写</string>
+    <string name="menu_casing_lower">全部转为小写</string>
+    <string name="menu_casing_sentence">每句首字母大写</string>
+    <string name="menu_open_video">打开视频…</string>
+    <string name="menu_show_hide_video">显示/隐藏视频</string>
+    <string name="menu_show_hide_controls">显示/隐藏播放控制区</string>
+    <string name="menu_fix_errors">修复常见错误</string>
+    <string name="menu_rewind_to_start">回到开头（清除阅读位置）</string>
+    <string name="menu_replace_subtitle">更换字幕文件…</string>
+    <string name="menu_replace_media">更换视频/音频…</string>
+    <string name="menu_close_media">关闭视频/音频</string>
+
+    <!-- 关于 / 许可 -->
+    <string name="menu_about">关于</string>
+    <string name="about_title">关于</string>
+    <string name="about_version">字幕编辑器 版本 %1$s（build %2$d）</string>
+    <string name="about_version_policy">版本规则：1.0 起，每完成一轮功能或修复就递增小版本号（1.1、1.2…），大的重构才动主版本号。</string>
+    <string name="about_ai">编写方式：本应用使用 Qwen3.8-Flash-Next 模型分析 SubTitleEdit 开源项目（https://github.com/SubtitleEdit/subtitleedit），然后全程由 AI 编写代码。</string>
+    <string name="about_licenses">代码许可</string>
+    <string name="about_license_upstream">如采用 SubTitleEdit 开源项目的代码（格式解析规则、常用修复逻辑等），使用原项目许可：GPL-3.0-or-later。\n\n上游项目：Subtitle Edit — https://github.com/SubtitleEdit/subtitleedit\n许可全文见上游仓库 LICENSE 文件；这部分若被再分发，须同样以 GPL-3.0 提供源代码。</string>
+    <string name="about_license_self">其他代码采用 MIT License。\n\nCopyright © 2026 字幕编辑器 作者\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: the above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND…</string>
+    <string name="about_license_deps">第三方库许可\n· AndroidX / Material 3 / Compose / Media3 — Apache License 2.0\n· JUnit — EPL 1.0</string>
+    <string name="about_close">关闭</string>
+    <string name="fab_new_cue">在当前时间新建字幕</string>
+    <string name="close_dirty_title">有未保存的修改</string>
+    <string name="close_dirty_msg">当前字幕已修改但尚未保存，如何处理？</string>
+    <string name="close_save_and_close">保存并关闭</string>
+    <string name="close_discard">放弃更改</string>
+    <string name="format_label">格式</string>
+    <string name="cue_count">%1$d 条字幕</string>
+    <string name="modified_mark">已修改</string>
+
+    <!-- 播放控制 -->
+    <string name="play_pause">播放/暂停</string>
+    <string name="prev_cue">上一条字幕</string>
+    <string name="next_cue">下一条字幕</string>
+    <string name="back_5s">后退 5 秒</string>
+    <string name="forward_5s">前进 5 秒</string>
+    <string name="no_video_hint">未加载视频 —— 点击“打开视频…”可对照画面编辑字幕</string>
+    <string name="current_cue_label">当前字幕 #%1$d</string>
+    <string name="hide_controls">隐藏播放控制区</string>
+    <string name="show_controls">显示控制区</string>
+    <string name="controls_hidden_hint">播放控制区已隐藏</string>
+
+    <!-- 字幕列表 -->
+    <string name="list_index">序号</string>
+    <string name="list_start">开始</string>
+    <string name="list_end">结束</string>
+    <string name="list_duration">时长</string>
+    <string name="list_text">文本</string>
+    <string name="list_columns">显示列</string>
+    <string name="col_index">行号</string>
+    <string name="col_start">开始时间</string>
+    <string name="col_end">结束时间</string>
+    <string name="col_duration">时长</string>
+    <string name="follow_current">播放时自动滚动跟随</string>
+    <string name="list_expand_long_cues">多行字幕自动增高显示全文（关闭后单行字幕与当前播放行仍会自动增高）</string>
+    <string name="list_expand_more">展开全文</string>
+    <string name="list_expand_less">收起</string>
+    <string name="list_row_height_hint">行高随文本自动增；单行字幕与正在播放的那一行始终完整显示</string>
+    <string name="empty_list">字幕为空，点击下方按钮添加第一条字幕</string>
+
+    <!-- 编辑弹层 -->
+    <string name="edit_cue_title">编辑字幕 #%1$d</string>
+    <string name="edit_new_cue_title">新建字幕</string>
+    <string name="field_start">开始时间</string>
+    <string name="field_end">结束时间</string>
+    <string name="field_duration">时长(秒)</string>
+    <string name="field_text">字幕文本</string>
+    <string name="btn_bold">加粗</string>
+    <string name="btn_italic">斜体</string>
+    <string name="btn_underline">下划线</string>
+    <string name="btn_set_start_here">起点=播放位置</string>
+    <string name="btn_set_end_here">终点=播放位置</string>
+    <string name="btn_delete">删除本行</string>
+    <string name="btn_duplicate">复制一行</string>
+    <string name="btn_merge_next">与下一条合并</string>
+    <string name="btn_merge_prev">与上一条合并</string>
+    <string name="btn_split">从光标处拆分</string>
+    <string name="btn_apply">应用</string>
+    <string name="btn_revert">还原</string>
+    <string name="stat_chars">%1$d 字符 · %2$d 行</string>
+    <string name="cue_prev">上一行</string>
+    <string name="cue_next">下一行</string>
+    <string name="frame_ms">按帧微调</string>
+
+    <!-- 平移时间对话框 -->
+    <string name="shift_title">平移字幕时间</string>
+    <string name="shift_all">全部字幕</string>
+    <string name="shift_from_selected">从选中行开始</string>
+    <string name="shift_amount">平移量</string>
+    <string name="shift_hours">时</string>
+    <string name="shift_minutes">分</string>
+    <string name="shift_seconds">秒</string>
+    <string name="shift_millis">毫秒</string>
+    <string name="shift_forward">向前（提前）</string>
+    <string name="shift_backward">向后（延后）</string>
+    <string name="shift_ok">确定平移</string>
+
+    <!-- 查找替换 -->
+    <string name="sr_search">查找内容</string>
+    <string name="sr_replace">替换为</string>
+    <string name="sr_find_next">查找下一个</string>
+    <string name="sr_replace_one">替换</string>
+    <string name="sr_replace_all">全部替换</string>
+    <string name="sr_not_found">未找到匹配内容</string>
+    <string name="sr_replaced_count">已替换 %1$d 处</string>
+
+    <!-- 另存为 -->
+    <string name="save_as_title">另存为</string>
+    <string name="save_as_format">目标格式</string>
+    <string name="save_as_name">文件名</string>
+    <string name="save_as_go">保存</string>
+
+    <!-- 设置 -->
+    <string name="settings_title">设置</string>
+    <string name="settings_list_font">列表字号</string>
+    <string name="settings_overlay_font">视频字幕叠加字号</string>
+    <string name="settings_font_sample_list">预览：第二十一条，不换行的超长单行字幕测试。</string>
+    <string name="settings_font_sample_overlay">预览：视频画面上叠加显示的字幕</string>
+    <string name="settings_theme">主题</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_dark">深色</string>
+    <string name="settings_fps">帧率（帧微调用）</string>
+    <string name="settings_auto_scroll">播放时自动滚动列表</string>
+    <string name="settings_keep_time">编辑时保持时长不变（改开始时间联动结束时间）</string>
+    <string name="settings_columns">字幕列表显示列</string>
+    <string name="settings_overlay_show">在视频画面上叠加显示字幕</string>
+    <string name="settings_controls_show">显示视频下方的播放控制区</string>
+    <string name="settings_expand_long_cues">超长字幕自动增高显示全文</string>
+    <string name="settings_remember_position">记住每个文件的阅读位置</string>
+    <string name="settings_clear_positions">清除全部阅读位置</string>
+    <string name="settings_clear_positions_hint">当前已记住 %1$d 个文件的位置</string>
+    <string name="settings_favorites_title">常用文件夹</string>
+    <string name="settings_favorites_none">还没有收藏：在首页「常用文件夹」右侧点「添加」，选一个放字幕的文件夹</string>
+    <string name="settings_favorites_count">已收藏 %1$d 个文件夹：</string>
+    <string name="settings_favorites_hint">收藏的文件夹带着长期授权，由应用自己列内容、自己打开文件，不经过系统文件选择器，所以在任何机型上都一样快。系统选择器的起始位置各家 ROM 会忽略，本版本已不再尝试记住</string>
+    <string name="settings_favorites_clear">清除全部常用文件夹（同时收回它们的授权）</string>
+
+    <!-- 提示消息 -->
+    <string name="msg_loaded">已加载 %1$s（%2$d 条字幕）</string>
+    <string name="msg_saved">已保存：%1$s</string>
+    <string name="msg_cannot_parse">无法解析该字幕文件</string>
+    <string name="msg_undo">已撤销</string>
+    <string name="msg_redo">已重做</string>
+    <string name="msg_err_open">打开文件失败：%1$s</string>
+    <string name="msg_err_save">保存失败：%1$s</string>
+    <string name="msg_video_loaded">已加载视频：%1$s</string>
+    <string name="msg_invalid_time">时间格式无效，示例：00:01:23.456</string>
+    <string name="msg_time_reversed_warn">开始时间晚于结束时间</string>
+</resources>
