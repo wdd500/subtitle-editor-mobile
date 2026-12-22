@@ -179,12 +179,3 @@ app/src/main/java/com/subtitleedit/mobile/
 - **编写方式**：功能集由 AI 模型（Qwen3.8-Flash-Next）分析上游 Subtitle Edit 项目得到，应用代码全程由 AI 编写，
   并在 Android 14 模拟器与真机上由人负责方向、验收与测试。
 - 相关商标归各自所有者；本项目不是 Subtitle Edit 官方产品，与其无隶属关系。
-
-**发布产物说明 / About the published binaries**
-
-- `app-release.apk`：已签名（自签名密钥 `CN=Subtitle Editor Mobile`，仅存于发布者本机，未入库）、已开启 R8 混淆与资源压缩。
-- `app-release-unsigned.apk`：未签名产物，不能安装，仅为让构建结果可核对而一并发布。
-- `app-debug.apk`：debug 签名，保留日志，便于排查问题。
-- 签名密钥库 `subtitle-release.jks` 与口令文件 `keystore.properties` **不在版本库里**（见 `.gitignore`）；
-  自行构建时请生成自己的密钥，或移除 `signingConfigs` 中的 `releaseLocal` 配置。
-
