@@ -1,6 +1,9 @@
 # 字幕编辑器 Mobile（Subtitle Edit Mobile）
 
 参照开源项目 [Subtitle Edit](https://github.com/SubtitleEdit/subtitleedit) 的**字幕浏览 / 查看 / 修改**核心功能，
+全程由Qwen3-flash-next模型生成（使用strata项目https://github.com/Niko1221/Strata）AI全程生成，经多版修改，字幕查看功能基本完备，因为是自用，后期如果没有太严重问题不会再更新了。
+希望对此功能有需要的朋友能有所帮助。
+
 为 Android 手机重新设计的原生应用（Kotlin + Jetpack Compose + Media3 ExoPlayer）。
 
 > 功能分析与桌面版 → 移动端的设计映射见 [docs/ANALYSIS.md](docs/ANALYSIS.md)。
