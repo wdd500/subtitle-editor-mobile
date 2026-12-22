@@ -52,8 +52,8 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             // 有 keystore.properties / subtitle-release.jks 就签，装到手机能直接跑；
-            // 没有就退回未签名包（CI 上不会因此失败）
-            if (file("../subtitle-release.jks").exists()) {
+            // 加 -PnoSigning 或没有密钥时产出未签名包（便于核对构建结果 / CI 不失败）
+            if (file("../subtitle-release.jks").exists() && !project.hasProperty("noSigning")) {
                 signingConfig = signingConfigs.getByName("releaseLocal")
             }
             proguardFiles(
